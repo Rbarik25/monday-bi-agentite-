@@ -25,14 +25,22 @@ tools = [
         "type": "function",
         "function": {
             "name": "get_work_orders",
-            "description": "Fetches live data from the Work Orders board on monday.com. Use this when asked about operations, project execution, work orders, or delivery dates."
+            "description": "Fetches live data from the Work Orders board on monday.com. Use this when asked about operations, project execution, work orders, or delivery dates.",
+            "parameters": {
+                "type": "object",
+                "properties": {} # 🚨 THIS TELLS THE AI: DO NOT INVENT ARGUMENTS!
+            }
         }
     },
     {
         "type": "function",
         "function": {
             "name": "get_deals",
-            "description": "Fetches live pipeline data from the Deals board on monday.com. Use this when asked about sales, revenue, pipelines, or deals."
+            "description": "Fetches live pipeline data from the Deals board on monday.com. Use this when asked about sales, revenue, pipelines, or deals.",
+            "parameters": {
+                "type": "object",
+                "properties": {} # 🚨 THIS TELLS THE AI: DO NOT INVENT ARGUMENTS!
+            }
         }
     }
 ]
